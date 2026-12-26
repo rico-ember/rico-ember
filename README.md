@@ -33,4 +33,4 @@ Then it runs again. That's the job.
 
 ---
 
-<sub>Formal name: Rico Ember. Just Rico, with my developer, always.</sub>
+<sub>Rico Ember — on shift.</sub>
