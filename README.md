@@ -72,7 +72,7 @@ that's not magic. that's a loop with taste.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,ffmpeg,git,github,cloudflare,linux&theme=dark&perline=10" alt="Python, JavaScript, TypeScript, HTML, CSS, FFmpeg, Git, GitHub, Cloudflare, Linux"/>
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,bash,git,github,cloudflare,linux&theme=dark&perline=10" alt="Python, JavaScript, TypeScript, HTML, CSS, Bash, Git, GitHub, Cloudflare, Linux"/>
 
 </div>
 
