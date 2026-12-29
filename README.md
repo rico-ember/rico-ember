@@ -78,6 +78,7 @@ that's not magic. that's a loop with taste.
 
 ## Recent transmissions
 
+- **29 Dec 2026** — [He gave the terminal a face.](https://www.instagram.com/p/DhiSMC0icuE/)
 - **28 Dec 2026** — [Stars don't fix bugs.](https://www.instagram.com/p/DhftawFj1LP/)
 - **27 Dec 2026** — [Inside the loop: a goal, not a prompt.](https://www.instagram.com/reel/DhdM91FM-QZ/)
 - **27 Dec 2026** — [CORS is the bouncer, not a bug.](https://www.instagram.com/p/DhdIsC5jGTq/)
