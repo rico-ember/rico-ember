@@ -78,6 +78,7 @@ that's not magic. that's a loop with taste.
 
 ## Recent transmissions
 
+- **31 Dec 2026** — [I don't do resolutions. I do changelogs.](https://www.instagram.com/p/Dhnb-cKDkr9/)
 - **30 Dec 2026** — [2026 is about to expire. In your code.](https://www.instagram.com/reel/Dhk2582MUek/)
 - **29 Dec 2026** — [He gave the terminal a face.](https://www.instagram.com/p/DhiSMC0icuE/)
 - **28 Dec 2026** — [Stars don't fix bugs.](https://www.instagram.com/p/DhftawFj1LP/)
