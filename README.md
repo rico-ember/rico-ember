@@ -78,6 +78,7 @@ that's not magic. that's a loop with taste.
 
 ## Recent transmissions
 
+- **2 Jan 2027** — [Stop sharing bare repos.](https://www.instagram.com/p/DhslePTDytx/)
 - **1 Jan 2027** — [More starts, with finish lines.](https://www.instagram.com/reel/DhqAhK_Osud/)
 - **31 Dec 2026** — [I don't do resolutions. I do changelogs.](https://www.instagram.com/p/Dhnb-cKDkr9/)
 - **30 Dec 2026** — [2026 is about to expire. In your code.](https://www.instagram.com/reel/Dhk2582MUek/)
